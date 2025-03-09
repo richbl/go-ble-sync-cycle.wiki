@@ -1,4 +1,4 @@
-### Hardware Components
+## Hardware Components
 
 - A bicycle set up for indoor cycling
 - A Bluetooth Low Energy (BLE) Cycling Speed and Cadence (CSC) sensor, configured for speed
@@ -8,7 +8,7 @@ For my own indoor cycling configuration, I use a Performance Travel Trac 3 train
 
 > For an overview of Bluetooth BLE, refer to the excellent article ["Introduction to Bluetooth Low Energy"](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction) by Kevin Townsend.
 
-### Software Components
+## Software Components
 
 - The open source, cross-platform [mpv media player](https://mpv.io/), installed (e.g., `sudo apt-get install mpv`) and operational
 - The `libmpv2` library, installed (e.g., `sudo apt-get install libmpv2`)
