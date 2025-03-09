@@ -1,38 +1,3 @@
-## Install Application Dependencies
-
-**BLE Sync Cycle** currently relies on the mpv media player for video playback (support for additional media players will be implemented in a future release). In order for the application to function, the mpv media player library must first be installed.
-
-1. Install the `libmpv2` library:
-
-    ```console
-    sudo apt-get install libmpv2
-    ```
-
-## Building the Application
-
-1. Clone the repository:
-
-    ```console
-    git clone https://github.com/richbl/go-ble-sync-cycle
-    cd go-ble-sync-cycle
-    ```
-
-2. Install Go package dependencies for the project:
-
-    ```console
-    go mod download
-    ```
-
-3. Build the application:
-
-    ```console
-    go build -o ble-sync-cycle cmd/*
-    ```
-
-The resulting `build` command will create the`ble-sync-cycle` executable in the current directory.
-
-## Editing the TOML File
-
 Edit the `config.toml` file found in the `internal/configuration` directory. The default file is shown below:
 
 ```toml
