@@ -1,5 +1,3 @@
-## Hardware Components
-
 - A bicycle set up for indoor cycling
 - A Bluetooth Low Energy (BLE) Cycling Speed and Cadence (CSC) sensor, configured for speed
 - A computer that supports Bluetooth (4.0+), preferably with a large flat screen display to watch video playback
