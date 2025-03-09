@@ -1,5 +1,3 @@
-## Building the Application
-
 1. Clone the repository:
 
     ```console
