@@ -22,7 +22,7 @@
 
 ## Basic Usage
 
-* [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage)
+* [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Running-the-Application)
     * [Setting the Configuration File Path](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#setting-the-configuration-file-path)
     * [Seeking to a Specific Time in the Video](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#seeking-to-a-specific-time-in-the-video)
     * [Displaying Help in BLE Sync Cycle](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#displaying-help-in-ble-sync-cycle)
