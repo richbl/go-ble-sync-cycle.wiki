@@ -1,5 +1,3 @@
-## Basic Usage
-
 At a high level, **BLE Sync Cycle** will perform the following:
 
 1. Scan for your BLE cycling sensor
