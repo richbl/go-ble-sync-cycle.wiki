@@ -22,11 +22,12 @@
 
 ## Basic Usage
 
-* [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Running-the-Application)
-    * [Setting the Configuration File Path](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#setting-the-configuration-file-path)
-    * [Seeking to a Specific Time in the Video](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#seeking-to-a-specific-time-in-the-video)
-    * [Displaying Help in BLE Sync Cycle](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#displaying-help-in-ble-sync-cycle)
-* [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage#running-the-application)
+* [Basic Usage](https://github.com/richbl/go-ble-sync-cycle#basic-usage)
+* [Overriding the Configuration File](https://github.com/richbl/go-ble-sync-cycle#overriding-the-configuration-file)
+    * [Setting the Configuration File Path](https://github.com/richbl/go-ble-sync-cycle#setting-the-configuration-file-path)
+    * [Seeking to a Specific Time in the Video](https://github.com/richbl/go-ble-sync-cycle#seeking-to-a-specific-time-in-the-video)
+    * [Displaying Help in BLE Sync Cycle](https://github.com/richbl/go-ble-sync-cycle#displaying-help-in-ble-sync-cycle)
+* [Running the Application](https://github.com/richbl/go-ble-sync-cycle#running-the-application)
 
 ## FAQ
 
