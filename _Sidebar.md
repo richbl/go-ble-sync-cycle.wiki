@@ -12,7 +12,7 @@
 ## Installation
 
 - [Install Application Dependencies](https://github.com/richbl/go-ble-sync-cycle/wiki/Install-Application-Dependencies)
-- [Building the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#building-the-application)
+- [Building the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Building-the-Application)
 - [Editing the TOML File](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#editing-the-toml-file)
     - [The [app] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-app-section)
     - [The [ble] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-ble-section)
