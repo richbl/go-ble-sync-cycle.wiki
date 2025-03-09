@@ -1,0 +1,23 @@
+## Features
+
+- Real-time synchronization between cycling speed and video playback
+- Support for compliant Bluetooth Low Energy (BLE) Cycling Speed and Cadence (CSC) sensors
+- TOML-based configuration for easy application customization that includes:
+    - BLE sensor identification (BD_ADDR)
+    - Bluetooth device scanning timeout
+    - Wheel circumference, required for accurate speed conversion
+    - Support for different speed units: miles per hour (mph) and kilometers per hour (km/h)
+    - Speed smoothing option for a more natural video playback
+    - Configurable choice of video file for playback
+    - Various display options for video playback, including:
+        - The display of sensor speed, video playback speed and playback time remaining via on-screen display (OSD)
+        - Video window scaling (full screen, half screen, etc.)
+        - OSD font size
+- Simple command-line interface provides real-time component feedback
+    - Command-line flag options permit for easy override of configuration settings, including:
+        - Location of the configuration file
+            - Multiple configuration files can be defined to support different cycling sessions and different bicycle configurations
+        - Where to start video playback (seek functionality)
+        - Display of application usage/help information
+- Configurable logging levels (debug, info, warn, error) to manage the information displayed during application execution
+- Graceful handling of connection interrupts and system signals ensures all components shut down cleanly
