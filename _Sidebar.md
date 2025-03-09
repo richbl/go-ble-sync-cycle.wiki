@@ -13,12 +13,12 @@
 
 - [Install Application Dependencies](https://github.com/richbl/go-ble-sync-cycle/wiki/Install-Application-Dependencies)
 - [Building the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Building-the-Application)
-- [Editing the TOML File](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#editing-the-toml-file)
-    - [The [app] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-app-section)
-    - [The [ble] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-ble-section)
-    - [The [speed] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-speed-section)
-    - [The [video] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-video-section)
-    - [The [video.OSD] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation#the-videoosd-section)
+- [Editing the TOML File](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File)
+    - [The [app] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File#the-app-section)
+    - [The [ble] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File#the-ble-section)
+    - [The [speed] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File#the-speed-section)
+    - [The [video] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File#the-video-section)
+    - [The [video.OSD] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File#the-videoosd-section)
 
 ## Basic Usage
 
