@@ -35,3 +35,11 @@
 ## Roadmap
 
 - [Roadmap](https://github.com/richbl/go-ble-sync-cycle/wiki/E.-Roadmap)
+
+## Acknowledgements
+
+- [Acknowledgements](https://github.com/richbl/go-ble-sync-cycle/wiki/F.-Acknowledgements)
+
+## License
+
+- [License](https://github.com/richbl/go-ble-sync-cycle/wiki/G.-License)
