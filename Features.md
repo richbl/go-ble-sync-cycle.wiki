@@ -1,5 +1,3 @@
-## Features
-
 - Real-time synchronization between cycling speed and video playback
 - Support for compliant Bluetooth Low Energy (BLE) Cycling Speed and Cadence (CSC) sensors
 - TOML-based configuration for easy application customization that includes:
