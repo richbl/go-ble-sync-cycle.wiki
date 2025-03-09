@@ -1,5 +1,3 @@
-## Requirements
-
 ### Hardware Components
 
 - A bicycle set up for indoor cycling
