@@ -23,11 +23,11 @@
 ## Basic Usage
 
 * [Overview](https://github.com/richbl/go-ble-sync-cycle/wiki/overview)
+* [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Running-the-Application)
 * [Overriding the Configuration File](https://github.com/richbl/go-ble-sync-cycle/wiki/overriding-the-configuration-file)
     * [Setting the Configuration File Path](https://github.com/richbl/go-ble-sync-cycle/wiki/overriding-the-configuration-file#setting-the-configuration-file-path)
     * [Seeking to a Specific Time in the Video](https://github.com/richbl/go-ble-sync-cycle/wiki/overriding-the-configuration-file#seeking-to-a-specific-time-in-the-video)
     * [Displaying Help in BLE Sync Cycle](https://github.com/richbl/go-ble-sync-cycle/wiki/overriding-the-configuration-file#displaying-help-in-ble-sync-cycle)
-* [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Running-the-Application)
 
 ## FAQ
 
