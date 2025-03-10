@@ -21,7 +21,11 @@ When **BLE Sync Cycle** is first started, it looks for a default configuration f
 
 One aspect of **BLE Sync Cycle**'s ability to specify different configuration files is that you could use different files for different cycling sessions, different bicycle configurations, different sensor configurations, different videos, etc.
 
-A training session configuration file could be created called `morning_training_italy.toml` and another called `afternoon_training_iceland.toml`, etc., each with a different set of videos and configuration settings for completely different training experiences.
+A training session configuration file could be created called `morning_training_italy.toml` and another called `afternoon_training_iceland.toml`, etc., each with a different set of videos and configuration settings for completely different training experiences. To start such a training session, you would run the following:
+
+```console
+./ble-sync-cycle --config /path/to/afternoon_training_iceland.toml
+```
 
 ## Seeking to a Specific Time in the Video
 
