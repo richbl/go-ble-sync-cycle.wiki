@@ -10,32 +10,31 @@
 
 ## Setting the Configuration File Path
 
-When **BLE Sync Cycle** is first started, it looks for a configuration file called `config.toml` in the current working directory. If you want  **BLE Sync Cycle** to look in a different location, you can specify the path to the file on the command line using the `--config` command line option:
+When **BLE Sync Cycle** is first started, it looks for a default configuration file called `config.toml` in the current working directory. If you want  **BLE Sync Cycle** to look in a different location, you can specify the path to the file on the command line using the `--config` (or `-c`) command line option:
 
 ```console
 ./ble-sync-cycle --config /path/to/config.toml
 ```
+> Note that if you specify a configuration file using this command line option, the filename can be anything (it does not have to be `config.toml`).
 
-Or, you can also use the `-c` command line option for the same behavior.
+### Creating a Library of BLE Sync Cycle Training Sessions
 
-One nice aspect of **BLE Sync Cycle**'s ability to specify different configuration files is that you could use different configuration files for different cycling sessions, different bicycle configurations, different sensors, etc. A training session configuration file could be created called "morning_training.toml" and another called "afternoon_training.toml", etc., each with a different set of videos and configuration settings for completely different training experiences.
+One aspect of **BLE Sync Cycle**'s ability to specify different configuration files is that you could use different files for different cycling sessions, different bicycle configurations, different sensor configurations, different videos, etc.
+
+A training session configuration file could be created called `morning_training_italy.toml` and another called `afternoon_training_iceland.toml`, etc., each with a different set of videos and configuration settings for completely different training experiences.
 
 ## Seeking to a Specific Time in the Video
 
-If you want to seek to a specific time in the video (useful in particularly long videos), you can use the `--seek` command line option. For example, to seek to 10 minutes and 30 seconds into the video, you would use the following command:
+If you want to seek to a specific time in the video (useful in particularly long videos), you can use the `--seek` (or `-s`) command line option. For example, to seek to 10 minutes and 30 seconds into the video, you would use the following command:
 
 ```console
 ./ble-sync-cycle --seek 10:30
 ```
 
-Or, you can also use the `-s` command line option for the same behavior.
-
 ## Displaying Help in **BLE Sync Cycle**
 
-To display the help message, you can use the `--help` command line option.
+To display the help message, you can use the `--help` (or `-h`) command line option.
 
 ```console
 ./ble-sync-cycle --help
 ```
-
-Or, you can also use the `-h` command line option for the same behavior.
