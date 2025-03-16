@@ -16,4 +16,4 @@ To run **BLE Sync Cycle**, execute the following command:
 
 If the application hasn't yet been built using the `go build` command, please refer to the [Building the Application](#building-the-application) section above.
 
-> Be sure the `config.toml` is located in the current working directory (where you ran the `ble-sync-cycle` command), or see the section below on how to override where the application looks for the `config.toml` file.
+> **IMPORTANT:** Be sure the `config.toml` is located in the current working directory (where you ran the `ble-sync-cycle` command), or see the next section on how to override where the application looks for the `config.toml` file.
