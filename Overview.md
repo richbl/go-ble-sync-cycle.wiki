@@ -6,7 +6,8 @@ At a high level, **BLE Sync Cycle** will perform the following:
 2. Connect to the sensor and start receiving speed data
 3. Launch MPV video playback
 4. Automatically adjust video speed based on your cycling speed
-5. Gracefully shutdown on interrupt (Ctrl+C)
+5. Display real-time cycling statistics in the video playback (optionally, via the on-screen display, or OSD)
+6. Gracefully shutdown on interrupt (Ctrl+C)
 
 To run the application, you need to first make sure that your Bluetooth devices are enabled and in range before running this command. On a computer or similar, you should have your Bluetooth radio turned on. On a BLE sensor, you typically "wake it up" by moving or shaking the device (i.e., spinning the bicycle wheel).
 
