@@ -1,3 +1,5 @@
+![bsc_example](https://github.com/user-attachments/assets/0eb908da-6d22-4e8a-a9e8-5702a01f3fe0)
+
 At a high level, **BLE Sync Cycle** will perform the following:
 
 1. Scan for your BLE cycling sensor
