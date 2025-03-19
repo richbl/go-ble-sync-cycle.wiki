@@ -1,1 +1,1 @@
-The **BLE Sync Cycle** Project
+The [**BLE Sync Cycle**](https://github.com/richbl/go-ble-sync-cycle) Project
