@@ -14,7 +14,7 @@
 
   Not necessarily. The Bluetooth package used by **BLE Sync Cycle**, [called Go Bluetooth by TinyGo.org](https://github.com/tinygo-org/bluetooth), is based on the [Bluetooth Low Energy (BLE) standard](https://en.wikipedia.org/wiki/Bluetooth_Low_Energy). Some Bluetooth devices may not be compatible with this protocol.
 
-- <u>Can one BLE peripheral device connect to multiple devices at the same time?</u>
+- <u>Can a single BLE peripheral device connect to multiple devices at the same time?</u>
 
   A Bluetooth Low Energy (BLE) network typically involves peripheral devices (like sensors, such as a Cycling Speed and Cadence, or CSC, sensor) that broadcast data, and central devices (like smartphones and computers) that connect to and receive this data. Although the BLE standard allows for the possibility of a single peripheral device connecting to multiple central devices concurrently, this feature is not commonly implemented in many commercially available BLE products.
 
