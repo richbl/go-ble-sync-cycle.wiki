@@ -16,7 +16,7 @@
 >
 - <u>Do all Bluetooth devices work with **BLE Sync Cycle**?</u>
 
-  Not necessarily. The Bluetooth package used by **BLE Sync Cycle**, [called Go Bluetooth by TinyGo.org](https://github.com/tinygo-org/bluetooth), is based on the [Bluetooth Low Energy (BLE) standard](https://en.wikipedia.org/wiki/Bluetooth_Low_Energy). Some Bluetooth devices may not be compatible with this protocol.
+  Not necessarily. The Bluetooth package used by **BLE Sync Cycle**, [called Go Bluetooth by TinyGo.org](https://github.com/tinygo-org/bluetooth), is based on the [Bluetooth Low Energy (BLE) standard](https://en.wikipedia.org/wiki/Bluetooth_Low_Energy). Note that the classic Bluetooth protocol (called Bluetooth Basic Rate/Enhanced Data Rate (BR/EDR)) is not the same as the BLE protocol, so some older Bluetooth devices may not be compatible with the BLE protocol.
 
 - <u>Can a single BLE peripheral device connect to multiple devices at the same time?</u>
 
@@ -30,4 +30,4 @@
 >
 - <u>My BLE sensor takes a long time to connect, and often times out. What can I do?</u>
 
-  The easiest solution is to just rerun **BLE Sync Cycle**, as that will usually give the BLE sensor enough time to establish a connection. If the issue persists,try increasing the `ble_connect_timeout` parameter in the `config.toml` file (see the [Editing the TOML File](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File) section). Different BLE devices have different advertising intervals, so you may need to adjust this value accordingly.
+  This is normal, as it takes time for BLE sensors to first advertise their services and characteristics, and then establish a connection with a central device. The easiest solution is to just rerun **BLE Sync Cycle**, as that will usually give the BLE sensor enough time to establish a connection. If the issue persists,try increasing the `ble_connect_timeout` parameter in the `config.toml` file (see the [Editing the TOML File](https://github.com/richbl/go-ble-sync-cycle/wiki/Editing-the-TOML-File) section). Different BLE devices have different advertising intervals, so you may need to adjust this value accordingly.

@@ -2,11 +2,16 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/12027074-e126-48d1-b9e5-25850e39dd62"><source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/12027074-e126-48d1-b9e5-25850e39dd62"><img src="[https://github.com/user-attachments/assets/12027074-e126-48d1-b9e5-25850e39dd62](https://github.com/user-attachments/assets/12027074-e126-48d1-b9e5-25850e39dd62)" width=300></picture>
 </p>
 
-Edit the `config.toml` file found in the `internal/configuration` directory. The default file is shown below:
+Edit the `config.toml` file found in the `internal/config` directory. With the exception of updating `sensor_bd_addr` to the actual sensor ID to be used, these default settings should be appropriate for most application use cases.
+
+The default `config.toml` file is shown below:
 
 ```toml
+# BLE Sync Cycle TOML configuration
+# 0.12.0
+
 [app]
-  logging_level = "debug" # Log messages to see during execution: "debug", "info", "warn", "error"
+  logging_level = "info" # Log messages to see during execution: "debug", "info", "warn", "error"
                           # where "debug" is the most verbose and "error" is least verbose
 
 [ble]
@@ -20,7 +25,7 @@ Edit the `config.toml` file found in the `internal/configuration` directory. The
   wheel_circumference_mm = 2155 # Wheel circumference in millimeters (50-3000) 
 
 [video]
-  media_player = "mpv"           # Media player to use (only "mpv" is currently supported)
+  media_player = "mpv"           # Media player to use ("mpv" or "vlc")
   file_path = "cycling_test.mp4" # Path to the video file to play
   window_scale_factor = 1.0      # Scale factor (0.1-1.0) for the video window (1.0 = full screen)
   seek_to_position = "00:00"     # Seek minutes:seconds ("MM:SS") into the video playback
@@ -28,11 +33,12 @@ Edit the `config.toml` file found in the `internal/configuration` directory. The
   speed_multiplier = 0.8         # Multiplier (0.1-1.5) that adjusts sensor speed to video playback speed
                                  # (0.1 = slower, 1.0 = normal, 1.5 = faster playback)
   [video.OSD]
-    font_size = 40                # Font size (10-200) for on-screen display (OSD)
     display_cycle_speed = true    # Display cycle speed on the on-screen display (true/false)
     display_playback_speed = true # Display video playback speed on the on-screen display (true/false)
     display_time_remaining = true # Display time remaining on the on-screen display (true/false)
-
+    font_size = 40                # Font size (10-200) for on-screen display (OSD)
+    margin_left = 25              # pixel offset of OSD (0-100) from the left of the media player window
+    margin_top = 25               # pixel offset of the OSD (0-100) from the top of the media player window
 ```
 
 An explanation of the various sections of the `config.toml` file is provided below:
@@ -77,7 +83,9 @@ The `[video]` section defines the configuration for the MPV video player compone
 
 ## The `[video.OSD]` Section
 
-- `font_size`: The font size for the on-screen display (OSD)
 - `display_cycle_speed`: A boolean value that indicates whether to display the cycle sensor speed on the on-screen display (OSD)
 - `display_playback_speed`: A boolean value that indicates whether to display the video playback speed on the on-screen display (OSD)
 - `display_time_remaining`: A boolean value that indicates whether to display the time remaining (using the format HH:MM:SS) on the on-screen display (OSD)
+- `font_size`: The font size for the on-screen display (OSD)
+- `margin_left`: The pixel offset of the OSD from the left of the media player window
+- `margin_top`: The pixel offset of the OSD from the top of the media player window
