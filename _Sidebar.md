@@ -22,7 +22,7 @@
 
 ## Basic Usage
 
-* [Overview](https://github.com/richbl/go-ble-sync-cycle/wiki/overview)
+* [Overview](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage:-Overview)
 * [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Running-the-Application)
 * [Overriding the Configuration File](https://github.com/richbl/go-ble-sync-cycle/wiki/overriding-the-configuration-file)
     * [Setting the Configuration File Path](https://github.com/richbl/go-ble-sync-cycle/wiki/overriding-the-configuration-file#setting-the-configuration-file-path)
