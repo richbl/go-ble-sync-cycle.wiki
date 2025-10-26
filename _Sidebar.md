@@ -1,4 +1,4 @@
-## BLE Sync Cycle
+# BLE Sync Cycle
 
 - [Home](https://github.com/richbl/go-ble-sync-cycle/wiki)
 - [Features](https://github.com/richbl/go-ble-sync-cycle/wiki/BLE-Sync-Cycle:-Features)
