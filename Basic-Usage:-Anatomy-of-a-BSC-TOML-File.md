@@ -78,7 +78,7 @@ The `[speed]` section defines the configuration for the speed controller compone
 
 > The smoothing window is a simple ring buffer that stores the last (n) speed measurements, meaning that it will create a moving average for the speed value. This helps to smooth out the speed data and provide a more natural video playback experience.
 
-### The [video] Section
+### The Video Section
 
 The `[video]` section defines the configuration for the MPV video player component. It includes the following parameters:
 
