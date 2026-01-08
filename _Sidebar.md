@@ -30,7 +30,7 @@
     - [The [ble] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage:-Anatomy-of-a-BSC-TOML-File#the-`[ble]`-section)
     - [The [speed] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage:-Anatomy-of-a-BSC-TOML-File#the-`[speed]`-section)
     - [The [video] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage:-Anatomy-of-a-BSC-TOML-File#the-video-section)
-    - [The [video.OSD] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage:-Anatomy-of-a-BSC-TOML-File#the-%5Bvideo.osd%5D-section)
+    - [The [video.OSD] Section](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage:-Anatomy-of-a-BSC-TOML-File#the-video-on-screen-display-section)
 
 ## FAQ
 
