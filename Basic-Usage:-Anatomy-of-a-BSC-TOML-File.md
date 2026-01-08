@@ -89,7 +89,7 @@ The `[video]` section defines the configuration for the MPV video player compone
 - `update_interval_secs`: The number of seconds to wait between video player updates
 - `speed_multiplier`: The relative playback speed of the video. Usually, a value of 1.0 is used (<1.0 will slow playback; >1.0 will speed up playback), as this is the default value (normal playback speed). However, since it's typically unknown what the speed of the vehicle is in the video during "normal speed" playback, it's recommended to experiment with different values to find a good balance between video playback speed and real-world cycling experience.
 
-### The [video.OSD] Section
+### The Video On-Screen Display Section
 
 - `display_cycle_speed`: A boolean value that indicates whether to display the cycle sensor speed on the on-screen display (OSD)
 - `display_playback_speed`: A boolean value that indicates whether to display the video playback speed on the on-screen display (OSD)
