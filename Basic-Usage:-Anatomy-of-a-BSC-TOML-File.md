@@ -50,7 +50,7 @@ The default `config.toml` file is shown below:
 
 An explanation of the various sections of the `config.toml` file is provided below:
 
-### The `[app]` Section
+### The [app] Section
 
 The `[app]` section is used for configuration of the **BLE Sync Cycle** application itself. It includes the following parameter:
 
