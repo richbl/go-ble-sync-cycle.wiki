@@ -1,7 +1,7 @@
 # BLE Sync Cycle
 
 - [Home](https://github.com/richbl/go-ble-sync-cycle/wiki)
-- [Features](https://github.com/richbl/go-ble-sync-cycle/wiki/BLE-Sync-Cycle-Features)
+- [Features](https://github.com/richbl/go-ble-sync-cycle/wiki/BLE-Sync-Cycle-%E2%80%90-Features)
 - [Rationale](https://github.com/richbl/go-ble-sync-cycle/wiki/BLE-Sync-Cycle-%E2%80%90-Rationale)
 
 ## Requirements
