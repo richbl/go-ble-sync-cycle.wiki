@@ -6,8 +6,8 @@
 
 ## Requirements
 
-- [Hardware](https://github.com/richbl/go-ble-sync-cycle/wiki/Requirements---Hardware)
-- [Software](https://github.com/richbl/go-ble-sync-cycle/wiki/Requirements---Software)
+- [Hardware](https://github.com/richbl/go-ble-sync-cycle/wiki/Hardware)
+- [Software](https://github.com/richbl/go-ble-sync-cycle/wiki/Software)
 
 ## Installation
 
