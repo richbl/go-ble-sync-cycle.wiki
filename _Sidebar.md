@@ -20,7 +20,7 @@
 - [Overview](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Overview)
 - [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Running-the-Application)
   - [GUI Mode](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-GUI-Mode)
-  - [CLI Mode](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-CLI-Mode)
+  - [CLI Mode](https://github.com/richbl/go-ble-sync-cycle/wiki/CLI-Mode)
     - [Using the Command Line Options](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Using-the-Command-Line-Options)
       - [Setting the Configuration File Path](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Using-the-Command-Line-Options#setting-the-configuration-file-path)
       - [Seeking to a Specific Time in the Video](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Using-the-Command-Line-Options#seeking-to-a-specific-time-in-the-video)
