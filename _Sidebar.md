@@ -11,7 +11,7 @@
 
 ## Installation
 
-- [Application Dependencies](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation---Application-Dependencies)
+- [Application Dependencies](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation_-_Application-Dependencies)
 - [Building the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation-%E2%80%90-Building-the-Application)
 - [Installing the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Installation-%E2%80%90-Installing-the-Application)
 
