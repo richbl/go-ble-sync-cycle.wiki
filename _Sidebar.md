@@ -17,7 +17,7 @@
 
 ## Basic Usage
 
-- [Overview](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Overview)
+- [Overview](https://github.com/richbl/go-ble-sync-cycle/wiki/basic-usage-overview)
 - [Running the Application](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-Running-the-Application)
   - [GUI Mode](https://github.com/richbl/go-ble-sync-cycle/wiki/Basic-Usage-%E2%80%90-GUI-Mode)
   - [CLI Mode](https://github.com/richbl/go-ble-sync-cycle/wiki/CLI-Mode)
